@@ -1,12 +1,427 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lia</title>
+<title>Julia Gold — Media Kit 2026</title>
+<meta name="description" content="Media kit 2026 de Julia Gold — moda, beleza, academia e UGC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Montserrat:wght@500;700;800;900&family=Mrs+Saint+Delafield&family=Playfair+Display:ital,wght@0,500;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.mg{--creme:#F6F0E4;--off:#FFF8F0;--paper:#FBF5EA;--greige:#C9BEAE;--marrom:#4A3328;--ink:#2B1B18;--vinho:#6B1F2E;--bordo:#4A1420;--rosa:#E58FAA;--rosa2:#F6D3DC;--rosad:#B8456B;
+min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0 24px;background:#3A1019;color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.mg *{box-sizing:border-box}
+.mg h2,.mg h3,.mg p,.mg ul,.mg li{margin:0;padding:0}
+.mg ul{list-style:none}
+.mg img{display:block;width:100%;height:100%;object-fit:cover}
+.mg a{color:inherit}
+.mh{width:min(1180px,94vw);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wm{display:flex;align-items:baseline;gap:8px;color:var(--off);text-decoration:none}
+.wm b{font:900 15px/1 'Montserrat',sans-serif;letter-spacing:.16em}
+.wm i{font:italic 400 28px/1 'Playfair Display',serif;color:var(--rosa)}
+.tbs{display:flex;gap:8px}
+.tb{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(255,248,240,.55);background:transparent;color:var(--off);font:500 15px/1 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.tb:hover{background:var(--off);color:var(--bordo)}
+.ctl{display:flex;align-items:center;gap:18px;color:var(--off)}
+.ar{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,248,240,.55);background:transparent;color:var(--off);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.ar:hover{background:var(--off);color:var(--bordo)}
+.lbl{min-width:190px;text-align:center;font:500 14px/1 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.hint{font:400 14px/1.4 'DM Sans',sans-serif;color:#E9D5D9;text-align:center}
+.hint.m{display:none}
+
+/* book */
+.book{position:relative;width:min(1180px,96vw,118vh);aspect-ratio:3/2;perspective:2800px;transition:transform .9s cubic-bezier(.5,.05,.2,1)}
+.book.cl{transform:translateX(-25%)}
+.book.en{transform:translateX(25%)}
+.leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.5,.05,.2,1),z-index 0s .5s}
+.leaf.on{transform:rotateY(-180deg)}
+.l1{z-index:10}.l2{z-index:9}.l3{z-index:8}.l4{z-index:7}.l5{z-index:6}.l6{z-index:5}.l7{z-index:4}.l8{z-index:3}.l9{z-index:2}.l10{z-index:1}
+.l1.on{z-index:1}.l2.on{z-index:2}.l3.on{z-index:3}.l4.on{z-index:4}.l5.on{z-index:5}.l6.on{z-index:6}.l7.on{z-index:7}.l8.on{z-index:8}.l9.on{z-index:9}.l10.on{z-index:10}
+.pg{position:absolute;inset:0;overflow:hidden;container-type:inline-size;background:var(--paper);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 2cqw 5cqw rgba(0,0,0,.28)}
+.pg.bk{transform:rotateY(180deg)}
+.pg::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(60,25,15,.2),rgba(60,25,15,0) 6%)}
+.pg.bk::after{background:linear-gradient(270deg,rgba(60,25,15,.2),rgba(60,25,15,0) 6%)}
+.dog{position:absolute;bottom:0;z-index:20;width:62px;height:62px;border:0;padding:0;background:transparent;cursor:pointer;opacity:1;transition:width .25s,height .25s}
+.dog.dr{right:0}
+.dog.dl{left:0}
+.dog::before{content:"";position:absolute;inset:0;background:var(--rosa);clip-path:polygon(100% 0,0 100%,100% 100%);opacity:.95;transition:background .2s}
+.dog.dl::before{clip-path:polygon(0 0,0 100%,100% 100%)}
+.dog:hover{width:84px;height:84px}
+.dog.off{display:none}
+
+/* page basics (everything scales with the page width) */
+.pad{position:absolute;inset:0;padding:8cqw 7cqw}
+.k{display:block;font:500 clamp(9px,2cqw,12px)/1 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--vinho)}
+.big{font:900 11cqw/.92 'Montserrat',sans-serif;color:var(--vinho);letter-spacing:-.02em;margin-top:2.4cqw}
+.big .it,.it{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;color:var(--rosad);letter-spacing:0}
+.tx{font:400 clamp(12.5px,3cqw,17px)/1.5 'DM Sans',sans-serif;color:var(--marrom)}
+.folio{position:absolute;bottom:3.4cqw;font:500 clamp(8px,1.8cqw,11px)/1 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--marrom);z-index:3}
+.pg.bk .folio{left:7cqw}
+.pg.fr .folio{right:7cqw}
+.im{position:absolute;overflow:hidden;background:var(--greige)}
+.im img{transition:transform .7s}
+.im:hover img{transform:scale(1.06)}
+.spk{position:absolute;pointer-events:none;background:#EE7FA3;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:flt 6s ease-in-out infinite}
+.spk.s{background:#C4C7D0}
+.spk.w{background:#FFF8F0}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2cqw)}}
+@media (prefers-reduced-motion:reduce){.spk{animation:none}.leaf,.book{transition:none}}
+
+/* cover */
+.cover{background:var(--bordo)}
+.cv-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,10,18,.72),rgba(40,10,18,0) 34%,rgba(40,10,18,0) 56%,rgba(40,10,18,.8))}
+.cv-top{position:absolute;left:6cqw;right:6cqw;top:5cqw;display:flex;justify-content:space-between;font:500 clamp(8px,1.9cqw,12px)/1 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fff}
+.cv-name{position:absolute;left:5.5cqw;top:9cqw;color:#fff}
+.cv-name b{display:block;font:900 22cqw/.9 'Montserrat',sans-serif;letter-spacing:-.03em}
+.cv-name i{display:block;font:italic 400 25cqw/.8 'Playfair Display',serif;color:var(--rosa);margin:-5.5cqw 0 0 30cqw}
+.burst{position:absolute;right:6cqw;top:50cqw;width:21cqw;aspect-ratio:1;background:var(--rosa);clip-path:polygon(50.0% 0.0%,59.3% 9.1%,71.7% 5.0%,76.2% 17.2%,89.1% 18.8%,87.8% 31.8%,98.7% 38.9%,92.0% 50.0%,98.7% 61.1%,87.8% 68.2%,89.1% 81.2%,76.2% 82.8%,71.7% 95.0%,59.3% 90.9%,50.0% 100.0%,40.7% 90.9%,28.3% 95.0%,23.8% 82.8%,10.9% 81.2%,12.2% 68.2%,1.3% 61.1%,8.0% 50.0%,1.3% 38.9%,12.2% 31.8%,10.9% 18.8%,23.8% 17.2%,28.3% 5.0%,40.7% 9.1%);display:grid;place-items:center;text-align:center;font:800 clamp(8px,2.3cqw,14px)/1.1 'Montserrat',sans-serif;color:var(--bordo);text-transform:uppercase;transform:rotate(-12deg)}
+.cv-lines{position:absolute;left:6cqw;bottom:10cqw;display:flex;flex-direction:column;align-items:flex-start;gap:1.6cqw;max-width:70cqw}
+.cv-lines li{padding:1.4cqw 3.2cqw;border-radius:999px;background:var(--off);color:var(--vinho);font:700 clamp(10px,2.5cqw,15px)/1.2 'Montserrat',sans-serif}
+.bcw{position:absolute;right:6cqw;bottom:6cqw;background:#fff;padding:1.2cqw 1.6cqw 1cqw;text-align:center}
+.bc{display:block;width:17cqw;height:7cqw;background:repeating-linear-gradient(90deg,#111 0 2px,#fff 2px 4px,#111 4px 5px,#fff 5px 8px,#111 8px 11px,#fff 11px 12px,#111 12px 13px,#fff 13px 16px)}
+.bcw small{display:block;margin-top:.6cqw;font:500 clamp(6px,1.4cqw,9px)/1 'DM Sans',sans-serif;letter-spacing:.12em;color:#111}
+
+/* toc */
+.toc{margin-top:4cqw}
+.toc li+li{border-top:1px solid rgba(74,51,40,.25)}
+.toc button{display:flex;align-items:center;gap:4cqw;width:100%;min-height:44px;padding:.9cqw 0;border:0;background:transparent;text-align:left;cursor:pointer;color:var(--ink);transition:padding .25s,color .2s}
+.toc button:hover{padding-left:2cqw;color:var(--vinho)}
+.toc em{flex:0 0 9cqw;font:italic 400 clamp(20px,6cqw,38px)/1 'Playfair Display',serif;color:var(--rosad)}
+.toc b{display:block;font:800 clamp(12px,3.1cqw,19px)/1.1 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.toc small{display:block;margin-top:.5cqw;font:400 clamp(11px,2.3cqw,14px)/1.3 'DM Sans',sans-serif;color:var(--marrom)}
+
+/* carta */
+.pol{float:right;width:33cqw;aspect-ratio:4/5;margin:1cqw 0 3cqw 4cqw;background:#fff;padding:1.6cqw 1.6cqw 5cqw;transform:rotate(2.2deg);box-shadow:0 1.4cqw 3cqw rgba(74,51,40,.25);position:relative}
+.pol .in{width:100%;height:100%;overflow:hidden}
+.pol .in img{object-position:50% 30%}
+.pol span{position:absolute;left:0;right:0;bottom:.8cqw;text-align:center;font:400 5.6cqw/1 'Mrs Saint Delafield',cursive;color:var(--vinho)}
+.cl-t p+p{margin-top:2.4cqw}
+.pq{margin:3.4cqw 0;padding-top:2.6cqw;border-top:.5cqw solid var(--rosa);font:italic 400 clamp(20px,6.4cqw,40px)/1.1 'Playfair Display',serif;color:var(--vinho);clear:both}
+
+/* numbers */
+.vin{background:var(--vinho)}
+.vin .k{color:var(--rosa)}
+.vin .big{color:var(--off)}
+.vin .big .it{color:var(--rosa2)}
+.nb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4cqw 5cqw;margin-top:7cqw}
+.nb div{padding-top:2.4cqw;border-top:1px solid rgba(246,211,220,.4)}
+.nb b{display:block;font:italic 400 clamp(30px,11.5cqw,72px)/1 'Playfair Display',serif;color:var(--rosa2)}
+.nb b small{font:500 clamp(11px,2.6cqw,15px)/1 'DM Sans',sans-serif;color:#EAD9D5;margin-left:1cqw;font-style:normal}
+.nb span{display:block;margin-top:1.2cqw;font:400 clamp(12px,2.8cqw,16px)/1.3 'DM Sans',sans-serif;color:#EAD9D5}
+.vin .folio{color:#EAD9D5}
+.dnw{display:flex;align-items:center;gap:5cqw;margin-top:5cqw}
+.dn{flex:0 0 30cqw;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--vinho) 0 88.2%,var(--rosa2) 88.2% 100%);display:grid;place-items:center}
+.dn div{width:70%;aspect-ratio:1;border-radius:50%;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dn b{font:italic 400 clamp(18px,6.4cqw,38px)/1 'Playfair Display',serif;color:var(--vinho)}
+.dn span{font:500 clamp(9px,2cqw,12px)/1.2 'DM Sans',sans-serif;color:var(--marrom)}
+.dnt{font:400 clamp(12.5px,3cqw,17px)/1.4 'DM Sans',sans-serif;color:var(--marrom)}
+.dnt b{display:block;font:italic 400 clamp(22px,7cqw,42px)/1 'Playfair Display',serif;color:var(--vinho)}
+.sub{margin-top:5cqw;font:500 clamp(9px,2cqw,12px)/1 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--vinho)}
+.rw{display:grid;grid-template-columns:11cqw minmax(0,1fr) 9cqw;align-items:center;gap:2cqw;margin-top:1.6cqw;font:400 clamp(11px,2.6cqw,15px)/1.2 'DM Sans',sans-serif;color:var(--marrom)}
+.rw.c{grid-template-columns:26cqw minmax(0,1fr) 9cqw}
+.rw i{display:block;height:1.8cqw;min-height:6px;background:var(--rosa2);border-radius:99px;overflow:hidden}
+.rw i s{display:block;height:100%;background:var(--vinho);border-radius:99px}
+.rw b{font-weight:500;color:var(--vinho);text-align:right}
+
+/* collages */
+.cap{position:absolute;padding:1cqw 2.6cqw;border-radius:999px;background:var(--off);color:var(--vinho);font:500 clamp(10px,2.2cqw,13px)/1 'DM Sans',sans-serif;z-index:2}
+.gr4{position:absolute;left:7cqw;right:7cqw;top:47cqw;bottom:12cqw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3cqw}
+.gr4 .im{position:relative;border-radius:0}
+.gr4 .im:nth-child(1){border-radius:12cqw 12cqw 0 0}
+.gr4 .im:nth-child(4){border-radius:0 0 12cqw 12cqw}
+.gr4 .cap{left:2cqw;bottom:2cqw}
+.phs{position:absolute;left:6cqw;right:6cqw;top:38cqw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3cqw}
+.vid{position:relative;display:block;aspect-ratio:9/16;border-radius:3cqw;overflow:hidden;background:var(--vinho);color:var(--off);text-decoration:none;transition:transform .3s}
+.vid:hover{transform:translateY(-1.2cqw)}
+.vid.t1{background:var(--rosad)}
+.vid.t2{background:var(--marrom)}
+.vid .pl{position:absolute;left:50%;top:44%;width:11cqw;height:11cqw;margin:-5.5cqw 0 0 -5.5cqw;border-radius:50%;background:rgba(255,248,240,.92);color:var(--vinho);display:grid;place-items:center}
+.vid .sd{position:absolute;right:1.6cqw;bottom:9cqw;display:flex;flex-direction:column;gap:2.4cqw;align-items:center;font:500 clamp(7px,1.6cqw,10px)/1 'DM Sans',sans-serif}
+.vid .sd span{display:flex;flex-direction:column;align-items:center;gap:.5cqw}
+.vid svg{width:4cqw;height:4cqw}
+.vid .bt{position:absolute;left:2cqw;bottom:2cqw;font:500 clamp(7px,1.6cqw,10px)/1.2 'DM Sans',sans-serif}
+.vid .bt b{display:block;font:800 clamp(8px,1.9cqw,12px)/1.2 'Montserrat',sans-serif}
+.vnote{position:absolute;left:7cqw;right:7cqw;bottom:13cqw}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--vinho);color:var(--off)!important;font:500 15px/1 'DM Sans',sans-serif;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:var(--bordo);transform:translateY(-2px)}
+.btn.r{background:var(--rosa);color:var(--bordo)!important}
+.btn.l{background:transparent;border:1.5px solid var(--off)}
+.vnote .tx{margin-bottom:2.4cqw}
+.lgs{position:absolute;left:7cqw;right:7cqw;top:42cqw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3cqw}
+.lg{aspect-ratio:3/2;border-radius:3cqw;background:#fff;border:1px solid rgba(74,51,40,.18);display:grid;place-items:center;text-align:center;color:var(--vinho);padding:2cqw}
+.lg b{font:900 clamp(12px,3.6cqw,22px)/1 'Montserrat',sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.lg i{font:italic 400 clamp(15px,4.6cqw,28px)/1 'Playfair Display',serif}
+.lg u{font:700 clamp(12px,3.4cqw,20px)/1 'DM Sans',sans-serif;text-decoration:none;letter-spacing:.2em;text-transform:uppercase}
+.rosa{background:var(--rosa2)}
+.ig{margin-top:6cqw}
+.ig li{display:flex;align-items:flex-start;gap:3cqw;padding:2.6cqw 0;border-top:1px solid rgba(74,51,40,.25);font:italic 400 clamp(15px,4.4cqw,26px)/1.2 'Playfair Display',serif;color:var(--vinho)}
+.ig li:last-child{border-bottom:1px solid rgba(74,51,40,.25)}
+.ig li .spk{position:relative;flex:0 0 3.4cqw;height:3.4cqw;margin-top:1.1cqw;animation:none}
+.chips{display:flex;flex-wrap:wrap;gap:1.8cqw;margin-top:4cqw}
+.chips li{padding:1.4cqw 3cqw;border-radius:999px;background:var(--rosa2);color:var(--vinho);font:500 clamp(11px,2.5cqw,15px)/1.2 'DM Sans',sans-serif}
+.cta{background:var(--vinho);color:var(--off)}
+.cta .k{color:var(--rosa)}
+.cta .big{color:var(--off);font-size:10cqw}
+.cta .big .it{color:var(--rosa2)}
+.cta .tx{color:#EAD9D5}
+.cta .folio{color:#EAD9D5}
+.ctl2{display:flex;flex-direction:column;gap:2cqw;align-items:flex-start;margin-top:4cqw}
+.ct-i{margin-top:4cqw;font:400 clamp(12px,2.9cqw,16px)/1.7 'DM Sans',sans-serif;color:#EAD9D5}
+.ct-i b{color:var(--rosa2);font-weight:500}
+
+/* mobile: one page at a time, turning like a magazine page */
+@media (max-width:859px){
+.mh{width:92vw}
+.tb{padding:0 14px;font-size:14px}
+.hint.d{display:none}
+.hint.m{display:block}
+.book{width:90vw;aspect-ratio:3/4.25;margin:6px auto 4px;perspective:1900px;display:block;overflow:visible;padding:0;transform:none!important;touch-action:pan-y;transition:none}
+.leaf{display:contents}
+.book .pg,.book .pg.bk{position:absolute;inset:0;width:auto;aspect-ratio:auto;flex:none;transform:none;transform-origin:left center;border-radius:4px;opacity:1;transition:transform .9s cubic-bezier(.45,.05,.2,1);box-shadow:0 1.5cqw 3cqw rgba(0,0,0,.25)}
+.book .pg.gone{transform:perspective(1900px) rotateY(-118deg);opacity:0;pointer-events:none;transition:transform .9s cubic-bezier(.45,.05,.2,1),opacity 0s .62s}
+.book .pg.hid{display:none}
+.pg::after{display:none}
+.dog{width:54px;height:54px}
+.dog:hover{width:54px;height:54px}
+.toc li+li{border-top-width:1px}
+#pg1{z-index:20}#pg2{z-index:19}#pg3{z-index:18}#pg4{z-index:17}#pg5{z-index:16}#pg6{z-index:15}#pg7{z-index:14}#pg8{z-index:13}#pg9{z-index:12}#pg10{z-index:11}#pg11{z-index:10}#pg12{z-index:9}#pg13{z-index:8}#pg14{z-index:7}#pg15{z-index:6}#pg16{z-index:5}#pg17{z-index:4}#pg18{z-index:3}#pg19{z-index:2}#pg20{z-index:1}
+}
+
+.vd{position:absolute;overflow:hidden;border-radius:3cqw;background:var(--bordo);display:block;text-decoration:none;transition:transform .3s}
+.vd:hover{transform:translateY(-1cqw)}
+.vd video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tg{position:absolute;left:1.6cqw;bottom:1.6cqw;z-index:2;padding:.9cqw 2.2cqw;border-radius:999px;background:var(--off);color:var(--vinho);font:800 clamp(8px,1.9cqw,12px)/1.2 'Montserrat',sans-serif}
+.rl{position:absolute;right:1.6cqw;top:1.6cqw;z-index:2;display:flex;align-items:center;gap:.8cqw;padding:.8cqw 1.8cqw;border-radius:999px;background:rgba(43,27,24,.55);color:#fff;font:500 clamp(7px,1.7cqw,11px)/1 'DM Sans',sans-serif}
+.vl{position:absolute;left:7cqw;right:7cqw;top:90cqw}
+.vl li{display:flex;gap:2.4cqw;align-items:baseline;padding:1.8cqw 0;border-top:1px solid rgba(74,51,40,.25);font:400 clamp(11px,2.7cqw,15px)/1.3 'DM Sans',sans-serif;color:var(--marrom)}
+.vl li b{flex:0 0 22cqw;font:800 clamp(10px,2.5cqw,14px)/1.2 'Montserrat',sans-serif;color:var(--vinho);text-transform:uppercase}
+.vn{position:absolute;left:7cqw;right:7cqw;bottom:11cqw;font:italic 400 clamp(15px,4.4cqw,26px)/1.2 'Playfair Display',serif;color:var(--vinho)}
+.bgs{position:absolute;left:6cqw;right:6cqw;top:40cqw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4cqw}
+.bg{aspect-ratio:3/2;border-radius:2.4cqw;background:#fff;border:1px solid rgba(74,51,40,.18);display:grid;place-items:center;text-align:center;color:var(--vinho);padding:1cqw}
+.bg.lg{padding:0;overflow:hidden}.bg.lg img{width:100%;height:100%;object-fit:cover;display:block}.bg.eo{grid-column:span 2;aspect-ratio:auto}
+.bg b{font:900 clamp(9px,2.5cqw,15px)/1.05 'Montserrat',sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.bg i{font:italic 400 clamp(11px,3.4cqw,20px)/1.05 'Playfair Display',serif}
+.bg u{font:700 clamp(8px,2.2cqw,13px)/1.1 'DM Sans',sans-serif;text-decoration:none;letter-spacing:.14em;text-transform:uppercase}
+.bgn{position:absolute;left:7cqw;right:7cqw;bottom:11cqw}
+.back{background:var(--bordo)}
+.bk-w{position:absolute;left:0;right:0;bottom:9cqw;text-align:center;color:#fff}
+.bk-w b{display:block;font:900 11cqw/.9 'Montserrat',sans-serif;letter-spacing:-.02em}
+.bk-w i{display:block;font:italic 400 13cqw/.9 'Playfair Display',serif;color:var(--rosa);margin-top:-2cqw}
+.bk-w span{display:block;margin-top:3cqw;font:500 clamp(9px,2cqw,12px)/1 'DM Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.ar-q{position:absolute;left:7cqw;right:7cqw;bottom:11cqw;font:italic 400 clamp(16px,4.8cqw,28px)/1.15 'Playfair Display',serif;color:var(--vinho)}
+.cvph{position:absolute;right:0;bottom:0;top:30cqw;width:82.7cqw;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%);mask-image:linear-gradient(180deg,transparent 0,#000 16%)}
+.chips.wk{gap:2.6cqw 2.2cqw;margin-top:8cqw}.chips.wk li{background:var(--off)}
+.cta .ct-i{overflow-wrap:anywhere}
+@media (max-width:859px){.toc button{min-height:38px;padding:.8cqw 0}.toc{margin-top:3cqw}}
+</style>
 </head>
 <body>
-<h1>Lia</h1>
-<p>Em breve.</p>
+<div class="mg">
+<header class="mh">
+<a class="wm" href="#topo"><b>JULIA</b><i>Gold</i></a>
+<div class="tbs"><button type="button" class="tb" onclick="jump(1,'pg2')">Sumário</button><button type="button" class="tb" onclick="jump(9,'pg19')">Contato</button></div>
+</header>
+<main class="book" id="book">
+<div class="leaf l1" id="leaf1">
+<section class="pg fr cover" id="pg1">
+<div class="cvph"><img src="assets/de46d0382a659ceb27d661946439892b.jpg" style="object-position:50% 50%" alt="Julia sentada na cama com casaco de pelo marrom e óculos escuros"></div>
+<div class="cv-shade" style="background:linear-gradient(180deg,rgba(40,10,18,0) 58%,rgba(40,10,18,.82))"></div>
+<div class="cv-top"><span>moda · beleza · academia · UGC</span><span>edição 2026</span></div>
+<h2 class="cv-name"><b>JULIA</b><i>Gold</i></h2>
+<div class="burst" style="right:auto;left:5cqw;top:60cqw"><span>media<br>kit<br>2026</span></div>
+<ul class="cv-lines"><li>885 mil visualizações nos últimos 30 dias</li><li>Moda fashion e academia</li><li>UGC e publicidade para marcas</li></ul>
+<div class="bcw"><span class="bc"></span><small>Nº 01 · SÃO PAULO</small></div>
+</section>
+<section class="pg bk" id="pg2"><div class="pad"><span class="k">nesta edição</span><h3 class="big">Sumá<span class="it">rio</span></h3><ul class="toc"><li><button type="button" onclick="jump(1,'pg3')"><em>03</em><span><b>Carta da Julia</b><small>quem sou eu</small></span></button></li><li><button type="button" onclick="jump(2,'pg4')"><em>04</em><span><b>Pesquisa de audiência</b><small>os números do Instagram</small></span></button></li><li><button type="button" onclick="jump(3,'pg6')"><em>06</em><span><b>Moda fashion e academia</b><small>looks e experiência usando cada peça</small></span></button></li><li><button type="button" onclick="jump(4,'pg8')"><em>08</em><span><b>Publicidade</b><small>campanhas para marcas</small></span></button></li><li><button type="button" onclick="jump(5,'pg10')"><em>10</em><span><b>Em vídeo</b><small>UGC, lifestyle e publicidade</small></span></button></li><li><button type="button" onclick="jump(6,'pg13')"><em>13</em><span><b>Skincare</b><small>produtos e rotinas</small></span></button></li><li><button type="button" onclick="jump(7,'pg15')"><em>15</em><span><b>Anunciantes e serviços</b><small>marcas e o que a marca recebe</small></span></button></li><li><button type="button" onclick="jump(9,'pg18')"><em>18</em><span><b>Como eu trabalho</b><small>formatos de conteúdo</small></span></button></li><li><button type="button" onclick="jump(9,'pg19')"><em>19</em><span><b>Contato</b><small>vamos criar algo juntas?</small></span></button></li></ul></div><div class="spk " style="right:7cqw;top:9cqw;width:7cqw;height:7cqw"></div><div class="folio">02 · Julia Gold</div></section>
+</div>
+<div class="leaf l2" id="leaf2">
+<section class="pg fr" id="pg3"><div class="pad"><span class="k">carta da julia</span><h3 class="big">Muito prazer, <span class="it">Ju</span></h3>
+<div style="margin-top:5cqw" class="cl-t"><div class="pol"><div class="in"><img src="assets/18b092206ba61b19550318c5e3218ee4.jpg" style="object-position:50% 30%" alt="Julia deitada na cama, sorrindo para a câmera"></div><span>Ju</span></div>
+<p class="tx">Sou publicitária, tenho 24 anos e moro em São Paulo. Adoro criar conteúdo e comecei a ter uma comunidade quando decidi compartilhar minha jornada de emagrecimento.</p>
+<p class="pq">Eu sou bem mais do que meu corpo.</p>
+<p class="tx">Passei a deixar meu lado artístico gritar e a criar conteúdo sobre tudo que gosto: moda, humor, fitness, autocuidado, dicas e muito mais. Eu amo mostrar tudo que uso e faço nos meus dias e incentivar as pessoas a serem protagonistas das próprias vidas.</p></div></div><div class="folio">Julia Gold · 03</div></section>
+<section class="pg bk vin" id="pg4"><div class="pad"><span class="k">pesquisa de audiência</span><h3 class="big">Meus <span class="it">números</span></h3>
+<div class="nb">
+<div><b>885<small>mil</small></b><span>visualizações</span></div>
+<div><b>+137<small>%</small></b><span>de visualizações em relação ao período anterior</span></div>
+<div><b>10<small>mil</small></b><span>seguidores</span></div>
+<div><b>1,6<small>mil</small></b><span>visitas ao perfil</span></div>
+<div><b>88,5<small>%</small></b><span>do público é feminino</span></div>
+<div><b>55,5<small>%</small></b><span>tem entre 25 e 44 anos</span></div>
+</div><p class="tx" style="margin-top:6cqw;color:#EAD9D5">Dados do Instagram Insights, últimos 30 dias.</p></div><div class="spk w" style="right:8cqw;top:9cqw;width:6cqw;height:6cqw"></div><div class="folio">04 · Julia Gold</div></section>
+</div>
+<div class="leaf l3" id="leaf3">
+<section class="pg fr" id="pg5"><div class="pad"><span class="k">quem me assiste</span>
+<div class="dnw"><div class="dn" style="background:conic-gradient(var(--vinho) 0 88.5%,var(--rosa2) 88.5% 100%)"><div><b>88,5%</b><span>mulheres</span></div></div><p class="dnt"><b>55,5%</b>da audiência tem entre 25 e 44 anos.</p></div>
+<p class="sub">faixa etária</p>
+<div class="rw"><span>18–24</span><i><s style="width:45.6%"></s></i><b>14,1%</b></div>
+<div class="rw"><span>25–34</span><i><s style="width:100%"></s></i><b>30,9%</b></div>
+<div class="rw"><span>35–44</span><i><s style="width:79.6%"></s></i><b>24,6%</b></div>
+<div class="rw"><span>45–54</span><i><s style="width:53.1%"></s></i><b>16,4%</b></div>
+<div class="rw"><span>55–64</span><i><s style="width:22%"></s></i><b>6,8%</b></div>
+</div><div class="folio">Julia Gold · 05</div></section>
+<section class="pg bk" id="pg6"><div class="pad"><span class="k">editorial</span><h3 class="big">Mo<span class="it">da</span></h3><p class="tx" style="margin-top:3cqw;max-width:56cqw">Amo um estilo fashionista e intercalo meus looks casuais e de academia.</p></div>
+<div class="im" style="left:7cqw;top:36cqw;width:46cqw;height:75.5cqw"><img src="assets/c5bbf34d0e365d99a81e11cc521bc4ea.jpg" style="object-position:50% 50%" alt="Conjunto branco de bolinhas, selfie no espelho"></div>
+<a class="vd" style="left:56cqw;top:36cqw;width:37cqw;height:65.8cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver look em vídeo no Instagram"><video src="assets/9004563aba3bce0176f588efa69bbcf6.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Look do dia</span></a>
+<div class="im" style="left:56cqw;top:104cqw;width:37cqw;height:26cqw"><img src="assets/c8b723c06a9a876db14cdba6bdffb024.jpg" style="object-position:50% 22%" alt="Corset de leopardo à noite"></div>
+<div class="spk " style="left:9cqw;top:116cqw;width:9cqw;height:9cqw"></div><div class="folio">06 · Julia Gold</div></section>
+</div>
+<div class="leaf l4" id="leaf4">
+<section class="pg fr" id="pg7"><div class="pad"><span class="k">editorial</span><h3 class="big">Aca<span class="it">demia</span></h3><p class="tx" style="margin-top:3cqw;max-width:62cqw">Mostro a minha experiência usando cada peça.</p></div>
+<div class="im" style="left:7cqw;top:42cqw;width:44cqw;height:66cqw"><img src="assets/c9554909b33379c988a21db04eea76df.jpg" alt="Macacão vermelho na academia"></div>
+<div class="im" style="left:54cqw;top:36cqw;width:39cqw;height:48cqw;border-radius:20cqw 20cqw 0 0"><img src="assets/532d1e131d0e32fc956a3491fc961226.jpg" alt="Macaquinho rosa no espelho da academia"></div>
+<div class="im" style="left:54cqw;top:87cqw;width:39cqw;height:30cqw"><img src="assets/dafe46035a1205c94975dc9e72ed042c.jpg" style="object-position:50% 35%" alt="Top e legging brancos"></div>
+<div class="spk s" style="left:40cqw;top:100cqw;width:9cqw;height:9cqw"></div><div class="folio">Julia Gold · 07</div></section>
+<section class="pg bk" id="pg8"><div class="pad"><span class="k">publicidade</span><h3 class="big">Cam<span class="it">panha</span></h3></div>
+<div class="im" style="left:7cqw;top:40cqw;width:58cqw;height:72.5cqw"><img src="assets/c272a4d07036975e8c53eb7db8ad01fd.jpg" style="object-position:50% 30%" alt="Julia de vermelho ao lado do frasco gigante de Squezzy"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Squezzy</span></div>
+<div class="im" style="left:68cqw;top:60cqw;width:25cqw;height:33.3cqw;border-radius:12cqw 12cqw 0 0"><img src="assets/cbd7fdb17fa81bb63d0faf6d4e578dc3.jpg" style="object-position:50% 40%" alt="Julia com frascos de Squezzy como bobs no cabelo"></div>
+<div class="spk " style="left:70cqw;top:100cqw;width:10cqw;height:10cqw"></div><div class="folio">08 · Julia Gold</div></section>
+</div>
+<div class="leaf l5" id="leaf5">
+<section class="pg fr" id="pg9"><div class="pad"><span class="k">publicidade</span><h3 class="big">Super <span class="it">Nutrition</span></h3></div>
+<div class="im" style="left:7cqw;top:42cqw;width:43cqw;height:53.7cqw"><img src="assets/1474c9672a75fe7a91860e9bb8b5ad5e.jpg" style="object-position:50% 40%" alt="Julia sentada na lata gigante de creatina Super Nutrition"></div>
+<div class="im" style="left:53cqw;top:36cqw;width:40cqw;height:50cqw;border-radius:20cqw 20cqw 0 0"><img src="assets/885f17d4d1f022f6b8b12f43c3a3a757.jpg" style="object-position:50% 40%" alt="Julia sentada na lata de creatina com limões"></div>
+<div class="im" style="left:7cqw;top:98cqw;width:43cqw;height:27cqw"><img src="assets/7da6c13f9bfd8ed15df60a41a74dc70f.jpg" style="object-position:50% 40%" alt="Julia de boné verde segurando latas de creatina"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Creatina</span></div>
+<a class="vd" style="left:70cqw;top:88cqw;width:23cqw;height:40.9cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver Supercafé no Instagram"><video src="assets/dc8a132674fb600a10466fb6f6c2f434.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Supercafé</span></a><div class="folio">Julia Gold · 09</div></section>
+<section class="pg bk" id="pg10"><div class="pad"><span class="k">em vídeo</span><h3 class="big"><span class="it">UGC</span></h3></div>
+<a class="vd" style="left:6cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/dd07f34eb73bf16049ab296691ee7cb1.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Auralina</span></a><a class="vd" style="left:36.7cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/d4e01310e966b18f7ea039992f185645.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Pantene</span></a><a class="vd" style="left:67.4cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/d347220185f4e9473a67ceb9c374a46a.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Bioré</span></a><ul class="vl"><li><b>Auralina</b><span>Unboxing com skincare</span></li><li><b>Pantene</b><span>Unboxing da linha Diamond Glow</span></li><li><b>Bioré</b><span>Limpeza facial em vídeo</span></li></ul><p class="vn">Abro a caixa e mostro item por item.</p>
+<div class="folio">10 · Julia Gold</div></section>
+</div>
+<div class="leaf l6" id="leaf6">
+<section class="pg fr" id="pg11"><div class="pad"><span class="k">em vídeo</span><h3 class="big">Life<span class="it">style</span></h3></div>
+<a class="vd" style="left:6cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/2353edc1e40d3374aec203370bd1f5a2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Pantene</span></a><a class="vd" style="left:36.7cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/47f16973010f098cc27f30010ee830a0.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Unboxing</span></a><a class="vd" style="left:67.4cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/1efc662253661d343ace7a2a450cea46.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Unboxing</span></a><ul class="vl"><li><b>Pantene</b><span>Rotina de cabelo, com o resultado</span></li><li><b>Unboxing</b><span>Perfume e maquiagem</span></li><li><b>Unboxing</b><span>Perfume e base</span></li></ul><p class="vn">O produto entra no meu dia, não só na prateleira.</p>
+<div class="folio">Julia Gold · 11</div></section>
+<section class="pg bk" id="pg12"><div class="pad"><span class="k">em vídeo</span><h3 class="big">Publici<span class="it">dade</span></h3></div>
+<a class="vd" style="left:6cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/f9cc8e41e4178d7b5e0131625e3a1ca2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Potere</span></a><a class="vd" style="left:36.7cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/b16e1510a840abf426cd23e7db18f3bb.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Nature Food Tech</span></a><a class="vd" style="left:67.4cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/2246d5cd6fe323cbcd284ff1e28e1ae8.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Squezzy</span></a><ul class="vl"><li><b>Potere</b><span>Acessórios no dia a dia</span></li><li><b>Nature Food Tech</b><span>Unboxing da caixa de barrinhas</span></li><li><b>Squezzy</b><span>Demonstração do produto</span></li></ul><p class="vn">Cada marca com o seu formato.</p>
+<div class="folio">12 · Julia Gold</div></section>
+</div>
+<div class="leaf l7" id="leaf7">
+<section class="pg fr" id="pg13"><div class="pad"><span class="k">skincare</span><h3 class="big">Pe<span class="it">le</span></h3><p class="tx" style="margin-top:3cqw;max-width:60cqw">Produtos e rotinas.</p></div>
+<div class="im" style="left:7cqw;top:38cqw;width:28cqw;height:50cqw"><img src="assets/55f8c0175f8038567d74953acb13759c.jpg" style="object-position:50% 40%" alt="Limpeza de pele em clínica com eletrodo de vidro"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Clínica</span></div>
+<div class="im" style="left:38cqw;top:38cqw;width:28cqw;height:50cqw"><img src="assets/e8a0520ece4f3fc3b26685fdacccdd65.jpg" style="object-position:50% 30%" alt="Selfie com máscara facial rosa"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Máscara</span></div>
+<div class="im" style="left:69cqw;top:38cqw;width:24cqw;height:50cqw"><img src="assets/7924e52861e8dcd074f67ff63d70e373.jpg" style="object-position:50% 45%" alt="Selfie de roupão azul com um produto na mão"></div>
+<div class="im" style="left:7cqw;top:91cqw;width:40cqw;height:36cqw"><img src="assets/be29b9d37c72dc31322e9a0403d347b1.jpg" style="object-position:50% 50%" alt="Passando sérum no rosto, toalha na cabeça"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Sérum</span></div>
+<div class="im" style="left:50cqw;top:91cqw;width:21cqw;height:36cqw"><img src="assets/962c84bf1669ff7c51ca94b9d06e6a6a.jpg" style="object-position:50% 55%" alt="Selfie de roupão azul segurando um produto"></div>
+<div class="im" style="left:74cqw;top:91cqw;width:19cqw;height:36cqw"><img src="assets/08b30488ff2d7b119d75466724860c3c.jpg" style="object-position:50% 50%" alt="Produto de skincare na mão"></div>
+<div class="folio">Julia Gold · 13</div></section>
+<section class="pg bk" id="pg14"><div class="pad"><span class="k">beleza</span><h3 class="big">Ma<span class="it">ke</span></h3><p class="tx" style="margin-top:3cqw;max-width:50cqw">Maquiagem e perfumaria.</p></div>
+<div class="im" style="left:7cqw;top:38cqw;width:40cqw;height:52cqw"><img src="assets/79f96bcfcc75da0badab828cf10eedf3.jpg" style="object-position:50% 30%" alt="Julia de roupão e toalha segurando uma base"></div>
+<div class="im" style="left:50cqw;top:32cqw;width:43cqw;height:54cqw;border-radius:21cqw 21cqw 0 0"><img src="assets/09a88c8180435d28b9d48ce8bd92809b.jpg" style="object-position:50% 30%" alt="Julia de roupão passando batom"></div>
+<div class="im" style="left:7cqw;top:94cqw;width:30cqw;height:34cqw"><img src="assets/5690143f4fd9d3bb5b9f9253cc7bec91.jpg" style="object-position:50% 30%" alt="Passando blush com pincel"></div>
+<a class="vd" style="left:40cqw;top:92cqw;width:19cqw;height:33.8cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver maquiagem em vídeo"><video src="assets/6bbc12c7ef23890b4656447e3273e1ba.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Maquiagem</span></a>
+<div class="im" style="left:62cqw;top:92cqw;width:31cqw;height:34cqw"><img src="assets/6fc8ba250fd0695516c929f9bd06ac73.jpg" style="object-position:50% 30%" alt="Julia segurando um body splash vermelho"></div>
+<div class="folio">14 · Julia Gold</div></section>
+</div>
+<div class="leaf l8" id="leaf8">
+<section class="pg fr" id="pg15"><div class="pad"><span class="k">anunciantes</span><h3 class="big">Marcas <span class="it">que confiaram</span></h3></div>
+<div class="bgs"><div class="bg lg"><img src="assets/8f72b3c7632206b8cc584adf958021da.png" alt="Logo Squezzy" loading="lazy"></div><div class="bg lg"><img src="assets/b66da76b6b2231565bb99a7424018867.png" alt="Logo Super Nutrition" loading="lazy"></div><div class="bg lg"><img src="assets/d28da872630c5d3a375182029e5fde56.png" alt="Logo Nature Food Tech" loading="lazy"></div><div class="bg lg"><img src="assets/18980fbcf74c66c6837de5300b8d4067.png" alt="Logo Potere" loading="lazy"></div><div class="bg lg"><img src="assets/966cd3a53096a58d0066e9784baaa95c.png" alt="Logo Rituária" loading="lazy"></div><div class="bg lg"><img src="assets/99047b23e4cc98a347a1e3c6a8707f17.png" alt="Logo Ayurterra" loading="lazy"></div><div class="bg lg"><img src="assets/e0977367453d00d9163f68b709ec3b8b.png" alt="Logo Pantene" loading="lazy"></div><div class="bg lg"><img src="assets/f022107abb3a12ad63f942b818b9f7ee.png" alt="Logo Desinchá" loading="lazy"></div><div class="bg lg"><img src="assets/634f1a493033af827fd0d56482167827.png" alt="Logo Auralina" loading="lazy"></div><div class="bg lg"><img src="assets/36179364d883df0f4f2c7a020ae6e091.png" alt="Logo Bioré" loading="lazy"></div><div class="bg eo" style="background:var(--rosa2)"><i>e outras</i></div></div>
+<div class="folio">Julia Gold · 15</div></section>
+<section class="pg bk rosa" id="pg16"><div class="pad"><span class="k">reportagem especial · projeto meu</span><h3 class="big">Elas em <span class="it">Evolução</span></h3><p class="tx" style="margin-top:3cqw;max-width:64cqw">Mulheres reunidas, movimento ao ar livre e muita troca. Alguns registros do dia.</p></div>
+<div class="im" style="left:7cqw;top:48cqw;width:40cqw;height:62cqw;border-radius:20cqw 20cqw 0 0"><img src="assets/d0318758a8503cb314da7fc0b46ff6bb.jpg" style="object-position:50% 40%" alt="Conjunto branco diante de um lago"></div>
+<div class="im" style="left:50cqw;top:48cqw;width:43cqw;height:30cqw"><img src="assets/86b0da6bf1a9fa96fedac2141992ec7a.jpg" alt="Correndo em uma alameda do parque"></div>
+<div class="im" style="left:50cqw;top:81cqw;width:43cqw;height:29cqw"><img src="assets/d760328fb1cda92166fda2e887314d58.jpg" alt="Mulheres treinando em grupo em um parque"></div>
+<div class="spk w" style="left:46cqw;top:113cqw;width:8cqw;height:8cqw"></div><div class="folio">16 · Julia Gold</div></section>
+</div>
+<div class="leaf l9" id="leaf9">
+<section class="pg fr" id="pg17"><div class="pad"><span class="k">serviços</span><h3 class="big">O que a marca <span class="it">recebe</span></h3><ul class="ig">
+<li><span class="spk"></span>Desenvolvimento de roteiro</li><li><span class="spk"></span>Conteúdo humanizado e autêntico</li><li><span class="spk"></span>Stories e reels do produto fazendo parte da minha rotina</li>
+<li><span class="spk"></span>Aumento do reconhecimento da marca</li><li><span class="spk"></span>Campanhas que conectam com o público-alvo</li><li><span class="spk"></span>Construção de relacionamento e fidelização</li></ul></div><div class="folio">Julia Gold · 17</div></section>
+<section class="pg bk rosa" id="pg18"><div class="pad"><span class="k">como eu trabalho</span><h3 class="big">Meu jeito <span class="it">de trabalhar</span></h3>
+<p class="tx" style="margin-top:6cqw">Cada marca trabalha com um formato. Eu junto o útil ao agradável para trabalhar da melhor forma com cada uma, sem perder a minha espontaneidade e a identidade da marca.</p>
+<ul class="chips wk"><li>unboxing</li><li>problema x solução</li><li>demonstração</li><li>mini vlog</li><li>rotina</li><li>stories com conexão</li></ul>
+<p class="tx" style="margin-top:6cqw">Em conteúdos UGC e de parceria.</p></div>
+<div class="im" style="left:7cqw;top:98cqw;width:27.3cqw;height:28cqw;border-radius:13cqw 13cqw 0 0"><img src="assets/7da6c13f9bfd8ed15df60a41a74dc70f.jpg" style="object-position:50% 40%" alt="Julia de boné verde segurando latas de creatina"></div>
+<div class="im" style="left:36.3cqw;top:98cqw;width:27.3cqw;height:28cqw"><img src="assets/2e326a1da60e30167cb99d66b0d72f18.jpg" style="object-position:50% 86%" alt="Máscara e leave-in Pantene ao lado da piscina"></div>
+<div class="im" style="left:65.6cqw;top:98cqw;width:27.3cqw;height:28cqw;border-radius:13cqw 13cqw 0 0"><img src="assets/94030849788e2e8992f1aa85d87527d9.jpg" style="object-position:50% 40%" alt="Barra de proteína na mão"></div>
+<div class="spk w" style="left:80cqw;top:84cqw;width:8cqw;height:8cqw"></div><div class="folio">18 · Julia Gold</div></section>
+</div>
+<div class="leaf l10" id="leaf10">
+<section class="pg fr cta" id="pg19"><div class="pad"><span class="k">contato</span><h3 class="big"><span class="it">Vamos criar</span> algo juntas?</h3>
+<p class="tx" style="margin-top:4cqw;max-width:44cqw">Me conta o que a sua marca quer contar e eu volto com a ideia de formato, roteiro e prazo.</p>
+<div class="ctl2"><a class="btn r" href="mailto:juliagold.contato@gmail.com">Enviar e-mail</a><a class="btn l" href="https://wa.me/5511934443138" target="_blank" rel="noopener">WhatsApp</a><a class="btn l" href="https://www.instagram.com/juliagold._/" target="_blank" rel="noopener">Instagram</a></div>
+<p class="ct-i" style="max-width:44cqw"><b>E-mail</b> juliagold.contato@gmail.com<br><b>WhatsApp</b> (11) 93444-3138<br><b>Instagram</b> @juliagold._</p></div>
+<div class="im" style="right:7cqw;top:48cqw;width:39cqw;height:76cqw;border-radius:19.5cqw 19.5cqw 0 0"><img src="assets/a8a731471e78ca2102958fd54fca58cc.jpg" style="object-position:50% 20%" alt="Julia de top marrom diante de uma parede de quadros"></div>
+<div class="spk " style="left:50cqw;top:112cqw;width:8cqw;height:8cqw"></div><div class="folio">Julia Gold · 19</div></section>
+<section class="pg bk back" id="pg20"><div class="im" style="inset:0"><img src="assets/ec44f379809562d4077ab6eaf3a2c125.jpg" style="object-position:50% 20%" alt="Selfie de roupão no banheiro"></div><div class="cv-shade" style="background:linear-gradient(180deg,rgba(40,10,18,0) 40%,rgba(40,10,18,.85))"></div>
+<div class="bk-w"><b>JULIA</b><i>Gold</i><span>obrigada por folhear</span></div></section>
+</div>
+<button type="button" class="dog dr" id="dogR" onclick="turn(1)" aria-label="Virar para a próxima página"></button>
+<button type="button" class="dog dl" id="dogL" onclick="turn(-1)" aria-label="Voltar uma página"></button>
+</main>
+<div class="ctl">
+<button type="button" class="ar" onclick="turn(-1)" aria-label="Página anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<span class="lbl" id="lbl">Capa</span>
+<button type="button" class="ar" onclick="turn(1)" aria-label="Próxima página"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<p class="hint d">Clique na ponta rosa da página ou nas setas para virar.</p>
+<p class="hint m">Deslize ou toque na ponta rosa para virar a página.</p>
+</div>
+<script>
+(function () {
+  var state = { s: 0, m: 1 };
+  function isMob() { return window.innerWidth < 860; }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+  function turn(d) {
+    if (isMob()) { state.m = clamp((state.m || 1) + d, 1, 20); }
+    else { state.s = clamp((state.s || 0) + d, 0, 10); }
+    render();
+  }
+  function jump(s, id) {
+    if (isMob()) { state.m = parseInt(String(id).replace('pg', ''), 10) || 1; }
+    else { state.s = s; }
+    render();
+  }
+  window.turn = turn;
+  window.jump = jump;
+
+  var tx = 0, ty = 0;
+  function tstart(e) { try { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } catch (x) {} }
+  function tend(e) {
+    try {
+      var t = e.changedTouches[0]; var dx = t.clientX - tx; var dy = t.clientY - ty;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) turn(dx < 0 ? 1 : -1);
+    } catch (x) {}
+  }
+
+  function render() {
+    var s = state.s || 0, m = state.m || 1, mob = isMob();
+    var label = mob
+      ? (m === 1 ? 'Capa' : m === 20 ? 'Contracapa' : 'Página ' + m + ' de 20')
+      : (s === 0 ? 'Capa' : s === 10 ? 'Contracapa' : 'Páginas ' + (2 * s) + '–' + (2 * s + 1) + ' de 20');
+    document.getElementById('lbl').textContent = label;
+
+    var book = document.getElementById('book');
+    book.classList.remove('cl', 'en');
+    if (s === 0) book.classList.add('cl'); else if (s === 10) book.classList.add('en');
+
+    var hideL = mob ? m === 1 : s === 0;
+    var hideR = mob ? m === 20 : s === 10;
+    document.getElementById('dogL').classList.toggle('off', hideL);
+    document.getElementById('dogR').classList.toggle('off', hideR);
+
+    for (var k = 1; k <= 10; k++) {
+      var leaf = document.getElementById('leaf' + k);
+      if (leaf) leaf.classList.toggle('on', s >= k);
+    }
+    for (var p = 1; p <= 20; p++) {
+      var pg = document.getElementById('pg' + p);
+      if (!pg) continue;
+      pg.classList.remove('gone', 'hid');
+      if (m > p) { pg.classList.add('gone'); if (m - p > 1) pg.classList.add('hid'); }
+      else if (p - m > 1) { pg.classList.add('hid'); }
+    }
+  }
+
+  window.addEventListener('resize', render);
+  document.addEventListener('DOMContentLoaded', function () {
+    var book = document.getElementById('book');
+    book.addEventListener('touchstart', tstart, { passive: true });
+    book.addEventListener('touchend', tend, { passive: true });
+    render();
+  });
+})();
+</script>
 </body>
 </html>
