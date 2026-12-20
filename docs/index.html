@@ -25,6 +25,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .tb:hover{background:var(--off);color:var(--bordo)}
 .ctl{display:flex;align-items:center;gap:18px;color:var(--off)}
 .ar{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,248,240,.55);background:transparent;color:var(--off);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.ar:disabled{visibility:hidden}
 .ar:hover{background:var(--off);color:var(--bordo)}
 .lbl{min-width:190px;text-align:center;font:500 14px/1 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .hint{font:400 14px/1.4 'DM Sans',sans-serif;color:#E9D5D9;text-align:center}
@@ -48,7 +49,10 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .dog::before{content:"";position:absolute;inset:0;background:var(--rosa);clip-path:polygon(100% 0,0 100%,100% 100%);opacity:.95;transition:background .2s}
 .dog.dl::before{clip-path:polygon(0 0,0 100%,100% 100%)}
 .dog:hover{width:84px;height:84px}
-.dog.off{display:none}
+/* wide screens: only the outer corner of each page */
+.fr .dog.dl,.bk .dog.dr{display:none}
+/* the side of a leaf that faces away must not take clicks */
+@media (min-width:860px){.leaf.on .fr,.leaf:not(.on) .bk{pointer-events:none}}
 
 /* page curl (mobile): .fold-u shades the page below, .fold is the lifted back of the sheet */
 .fold-u,.fold{position:absolute;top:0;left:0;height:100%;pointer-events:none;display:none}
@@ -56,6 +60,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .fold{width:calc(100% + 36px);z-index:22;transform-origin:0 0;will-change:transform,clip-path}
 .book.turning .fold-u,.book.turning .fold{display:block}
 .fold-p{position:absolute;top:0;bottom:0;left:0;right:36px;background:#F3EADB}
+.fold-p::after{content:"";position:absolute;right:0;bottom:0;width:54px;height:54px;background:var(--rosa);clip-path:polygon(100% 0,0 100%,100% 100%)}
 .fold-e{position:absolute;top:0;bottom:0;right:0;width:36px;background:linear-gradient(90deg,rgba(40,12,16,.3),rgba(40,12,16,0))}
 .fold-s{position:absolute;left:0;top:-100%;width:60%;height:300%;transform-origin:0 50%}
 .fold-u .fold-s{background:linear-gradient(90deg,rgba(40,12,16,.45),rgba(40,12,16,.12) 35%,rgba(40,12,16,0))}
@@ -192,9 +197,9 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .book .pg,.book .pg.bk{position:absolute;inset:0;width:auto;aspect-ratio:auto;flex:none;transform:none;transform-origin:left center;border-radius:4px;box-shadow:0 1.5cqw 3cqw rgba(0,0,0,.25)}
 .book .pg.gone{visibility:hidden;pointer-events:none}
 .book.turning .pg{will-change:clip-path}
-.book.turning .dog{visibility:hidden}
 .book .pg.hid{display:none}
 .pg::after{display:none}
+.book .pg .dog{display:block}
 .dog{width:54px;height:54px}
 .dog:hover{width:54px;height:54px}
 .toc li+li{border-top-width:1px}
@@ -361,13 +366,11 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 </div>
 <div class="fold-u" aria-hidden="true"><div class="fold-s"></div></div>
 <div class="fold" id="fold" aria-hidden="true"><div class="fold-p"></div><div class="fold-s"></div><div class="fold-e"></div></div>
-<button type="button" class="dog dr" id="dogR" onclick="turn(1)" aria-label="Virar para a próxima página"></button>
-<button type="button" class="dog dl" id="dogL" onclick="turn(-1)" aria-label="Voltar uma página"></button>
 </main>
 <div class="ctl">
-<button type="button" class="ar" onclick="turn(-1)" aria-label="Página anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="ar" id="arL" onclick="turn(-1)" aria-label="Página anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
 <span class="lbl" id="lbl">Capa</span>
-<button type="button" class="ar" onclick="turn(1)" aria-label="Próxima página"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+<button type="button" class="ar" id="arR" onclick="turn(1)" aria-label="Próxima página"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
 </div>
 <p class="hint d">Clique na ponta rosa da página ou nas setas para virar.</p>
 <p class="hint m">Arraste a página ou toque na ponta rosa para virar.</p>
@@ -571,6 +574,19 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     $('lbl').textContent = isMob()
       ? (m === 1 ? 'Capa' : m === 20 ? 'Contracapa' : 'Página ' + m + ' de 20')
       : (s === 0 ? 'Capa' : s === 10 ? 'Contracapa' : 'Páginas ' + (2 * s) + '–' + (2 * s + 1) + ' de 20');
+    // No arrow where there is no page left to turn
+    $('arL').disabled = isMob() ? m === 1 : s === 0;
+    $('arR').disabled = isMob() ? m === 20 : s === 10;
+  }
+
+  function corner(p, dir) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'dog ' + (dir > 0 ? 'dr' : 'dl');
+    b.tabIndex = -1; // the arrows below the book do the same for keyboard and screen readers
+    b.setAttribute('aria-hidden', 'true');
+    b.addEventListener('click', function () { turn(dir); });
+    $('pg' + p).appendChild(b);
   }
 
   function render() {
@@ -580,11 +596,6 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     var book = document.getElementById('book');
     book.classList.remove('cl', 'en');
     if (s === 0) book.classList.add('cl'); else if (s === 10) book.classList.add('en');
-
-    var hideL = mob ? m === 1 : s === 0;
-    var hideR = mob ? m === 20 : s === 10;
-    document.getElementById('dogL').classList.toggle('off', hideL);
-    document.getElementById('dogR').classList.toggle('off', hideR);
 
     for (var k = 1; k <= 10; k++) {
       var leaf = document.getElementById('leaf' + k);
@@ -607,6 +618,8 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
   });
   document.addEventListener('DOMContentLoaded', function () {
     var book = document.getElementById('book');
+    // The pink corners belong to the pages, so they turn and fold together with the paper
+    for (var p = 1; p <= 20; p++) { if (p < 20) corner(p, 1); if (p > 1) corner(p, -1); }
     book.addEventListener('pointerdown', down);
     book.addEventListener('pointermove', move);
     book.addEventListener('pointerup', function (e) { up(e, false); });
