@@ -15,6 +15,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .mg h2,.mg h3,.mg p,.mg ul,.mg li{margin:0;padding:0}
 .mg ul{list-style:none}
 .mg img{display:block;width:100%;height:100%;object-fit:cover}
+.book img,.book video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 .mg a{color:inherit}
 .mh{width:min(1180px,94vw);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .mg .wm{display:flex;align-items:baseline;gap:8px;color:var(--off);text-decoration:none}
@@ -533,6 +534,9 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     leaf.style.transition = 'none';
     leaf.style.transform = 'none';
     leaf.style.zIndex = 30;
+    // Flat while it bends: in 3D the browser sorts the two pages of the leaf (and its videos) by depth;
+    // as they lie in the same plane, tablets kept swapping them and the back page flickered through
+    leaf.style.transformStyle = 'flat';
     sp.top.style.transform = 'translateX(' + sp.tb + 'px)';
     sp.back.style.transformOrigin = '0 0';
     sp.back.style.zIndex = 2; // the bent part always lies over the page on top
@@ -595,6 +599,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     var leaf = sp.leaf;
     leaf.style.transform = '';
     leaf.style.zIndex = '';
+    leaf.style.transformStyle = '';
     render();
     leaf.getBoundingClientRect();
     leaf.style.transition = '';
@@ -634,7 +639,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 
   function down(e) {
     if (e.pointerType === 'mouse') return;
-    if (!e.isPrimary) { up(e, true); return; }
+    if (!e.isPrimary) return; // a palm or a second finger must not stop the turn
     finish();
     drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, dir: 0, lx: e.clientX, lt: e.timeStamp, v: 0 };
   }
