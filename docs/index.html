@@ -37,8 +37,8 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .book.en{transform:translateX(25%)}
 .leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.5,.05,.2,1),z-index 0s .5s}
 .leaf.on{transform:rotateY(-180deg)}
-.l1{z-index:10}.l2{z-index:9}.l3{z-index:8}.l4{z-index:7}.l5{z-index:6}.l6{z-index:5}.l7{z-index:4}.l8{z-index:3}.l9{z-index:2}.l10{z-index:1}
-.l1.on{z-index:1}.l2.on{z-index:2}.l3.on{z-index:3}.l4.on{z-index:4}.l5.on{z-index:5}.l6.on{z-index:6}.l7.on{z-index:7}.l8.on{z-index:8}.l9.on{z-index:9}.l10.on{z-index:10}
+.l1{z-index:11}.l2{z-index:10}.l3{z-index:9}.l4{z-index:8}.l5{z-index:7}.l6{z-index:6}.l7{z-index:5}.l8{z-index:4}.l9{z-index:3}.l10{z-index:2}.l11{z-index:1}
+.l1.on{z-index:1}.l2.on{z-index:2}.l3.on{z-index:3}.l4.on{z-index:4}.l5.on{z-index:5}.l6.on{z-index:6}.l7.on{z-index:7}.l8.on{z-index:8}.l9.on{z-index:9}.l10.on{z-index:10}.l11.on{z-index:11}
 .pg{position:absolute;inset:0;overflow:hidden;container-type:inline-size;background:var(--paper);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 2cqw 5cqw rgba(0,0,0,.28)}
 .pg.bk{transform:rotateY(180deg)}
 .pg::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(60,25,15,.2),rgba(60,25,15,0) 6%)}
@@ -53,6 +53,15 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .fr .dog.dl,.bk .dog.dr{display:none}
 /* the side of a leaf that faces away must not take clicks */
 @media (min-width:860px){.leaf.on .fr,.leaf:not(.on) .bk{pointer-events:none}}
+
+.ctq{position:absolute;display:flex;align-items:center}.ctq p{font:italic 400 clamp(14px,4.6cqw,27px)/1.35 'Playfair Display',serif;color:var(--rosa2)}
+.ctcs{position:absolute;left:7cqw;right:7cqw;bottom:17cqw;display:flex;flex-direction:column;gap:2cqw}
+.ctc{display:flex;align-items:center;justify-content:space-between;gap:3cqw;height:12cqw;min-height:42px;padding:0 5cqw;border-radius:999px;border:1.5px solid rgba(255,248,240,.6);color:var(--off);text-decoration:none;transition:background .15s,color .15s,border-color .15s,transform .15s}
+.ctc span{display:flex;flex-direction:column;gap:.6cqw;min-width:0}.ctc b{font:800 clamp(11px,3cqw,17px)/1.1 'Montserrat',sans-serif}.ctc small{font:400 clamp(10px,2.6cqw,15px)/1.1 'DM Sans',sans-serif;opacity:.85}.ctc i{font:400 clamp(14px,4cqw,22px)/1 'DM Sans',sans-serif;font-style:normal}
+.ctc.ou{background:var(--ouro);border-color:var(--ouro);color:var(--bordo)}
+.ctc:hover,.ctc:active,.ctc:focus-visible,.ctc.sel{background:var(--rosa);border-color:var(--rosa);color:var(--bordo)}.ctc:active{transform:scale(.97)}
+.ctg{position:absolute;left:7cqw;right:7cqw;bottom:11cqw;text-align:center;font:400 clamp(10px,2.4cqw,14px)/1.3 'DM Sans',sans-serif;color:#EAD9D5;text-decoration:underline;text-underline-offset:3px}.ctg:active{color:var(--rosa)}
+.btn:active,.btn.r:active,.btn.l:active,.tb:active,.ar:active{background:var(--rosa);border-color:var(--rosa);color:var(--bordo)!important}.toc button:active{background:var(--rosa2)}
 
 /* page curl (mobile): .fold-u shades the page below, .fold is the lifted back of the sheet */
 .fold-u,.fold{position:absolute;top:0;left:0;height:100%;pointer-events:none;display:none}
@@ -203,7 +212,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .dog{width:54px;height:54px}
 .dog:hover{width:54px;height:54px}
 .toc li+li{border-top-width:1px}
-#pg1{z-index:20}#pg2{z-index:19}#pg3{z-index:18}#pg4{z-index:17}#pg5{z-index:16}#pg6{z-index:15}#pg7{z-index:14}#pg8{z-index:13}#pg9{z-index:12}#pg10{z-index:11}#pg11{z-index:10}#pg12{z-index:9}#pg13{z-index:8}#pg14{z-index:7}#pg15{z-index:6}#pg16{z-index:5}#pg17{z-index:4}#pg18{z-index:3}#pg19{z-index:2}#pg20{z-index:1}
+#pg1{z-index:22}#pg2{z-index:21}#pg3{z-index:20}#pg4{z-index:19}#pg5{z-index:18}#pg6{z-index:17}#pg7{z-index:16}#pg8{z-index:15}#pg9{z-index:14}#pg10{z-index:13}#pg11{z-index:12}#pg12{z-index:11}#pg13{z-index:10}#pg14{z-index:9}#pg15{z-index:8}#pg16{z-index:7}#pg17{z-index:6}#pg18{z-index:5}#pg19{z-index:4}#pg20{z-index:3}#pg21{z-index:2}#pg22{z-index:1}
 }
 
 .vd{position:absolute;overflow:hidden;border-radius:3cqw;background:var(--bordo);display:block;text-decoration:none;transition:transform .3s}
@@ -238,7 +247,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 <div class="mg">
 <header class="mh">
 <a class="wm" href="#topo"><b>JULIA</b><i>Gold</i></a>
-<div class="tbs"><button type="button" class="tb" onclick="jump(1,'pg2')">Sumário</button><button type="button" class="tb" onclick="jump(9,'pg19')">Contato</button></div>
+<div class="tbs"><button type="button" class="tb" onclick="jump(1,'pg2')">Sumário</button><button type="button" class="tb" onclick="jump(10,'pg21')">Contato</button></div>
 </header>
 <main class="book" id="book">
 <div class="leaf l1" id="leaf1">
@@ -248,10 +257,10 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 <div class="cv-top"><span>moda · beleza · academia · UGC</span><span>edição 2026</span></div>
 <h2 class="cv-name"><b>JULIA</b><i>Gold</i></h2>
 <div class="burst" style="right:auto;left:5cqw;top:60cqw"><span>media<br>kit<br>2026</span></div>
-<ul class="cv-lines"><li>885 mil visualizações nos últimos 30 dias</li><li>Moda fashion e academia</li><li>UGC e publicidade para marcas</li></ul>
+<ul class="cv-lines"><li>1 milhão de visualizações nos últimos 30 dias</li><li>Moda fashion e academia</li><li>UGC e publicidade para marcas</li></ul>
 <div class="bcw"><span class="bc"></span><small>Nº 01 · SÃO PAULO</small></div>
 </section>
-<section class="pg bk" id="pg2"><div class="pad"><span class="k">nesta edição</span><h3 class="big">Sumá<span class="it">rio</span></h3><ul class="toc"><li><button type="button" onclick="jump(1,'pg3')"><em>03</em><span><b>Carta da Julia</b><small>quem sou eu</small></span></button></li><li><button type="button" onclick="jump(2,'pg4')"><em>04</em><span><b>Pesquisa de audiência</b><small>os números do Instagram</small></span></button></li><li><button type="button" onclick="jump(3,'pg6')"><em>06</em><span><b>Moda fashion e academia</b><small>looks e experiência usando cada peça</small></span></button></li><li><button type="button" onclick="jump(4,'pg8')"><em>08</em><span><b>Publicidade</b><small>campanhas para marcas</small></span></button></li><li><button type="button" onclick="jump(5,'pg10')"><em>10</em><span><b>Em vídeo</b><small>UGC, lifestyle e publicidade</small></span></button></li><li><button type="button" onclick="jump(6,'pg13')"><em>13</em><span><b>Skincare</b><small>produtos e rotinas</small></span></button></li><li><button type="button" onclick="jump(7,'pg15')"><em>15</em><span><b>Anunciantes e serviços</b><small>marcas e o que a marca recebe</small></span></button></li><li><button type="button" onclick="jump(9,'pg18')"><em>18</em><span><b>Como eu trabalho</b><small>formatos de conteúdo</small></span></button></li><li><button type="button" onclick="jump(9,'pg19')"><em>19</em><span><b>Contato</b><small>vamos criar algo juntas?</small></span></button></li></ul></div><div class="spk " style="right:7cqw;top:9cqw;width:7cqw;height:7cqw"></div><div class="folio">02 · Julia Gold</div></section>
+<section class="pg bk" id="pg2"><div class="pad"><span class="k">nesta edição</span><h3 class="big">Sumá<span class="it">rio</span></h3><ul class="toc"><li><button type="button" onclick="jump(1,'pg3')"><em>03</em><span><b>Carta da Julia</b><small>quem sou eu</small></span></button></li><li><button type="button" onclick="jump(2,'pg4')"><em>04</em><span><b>Pesquisa de audiência</b><small>os números do Instagram</small></span></button></li><li><button type="button" onclick="jump(3,'pg6')"><em>06</em><span><b>Moda fashion e academia</b><small>looks e experiência usando cada peça</small></span></button></li><li><button type="button" onclick="jump(4,'pg8')"><em>08</em><span><b>Publicidade</b><small>campanhas para marcas</small></span></button></li><li><button type="button" onclick="jump(5,'pg10')"><em>10</em><span><b>Em vídeo</b><small>UGC, lifestyle, publicidade, Reels e Stories</small></span></button></li><li><button type="button" onclick="jump(7,'pg15')"><em>15</em><span><b>Skincare</b><small>produtos e rotinas</small></span></button></li><li><button type="button" onclick="jump(8,'pg17')"><em>17</em><span><b>Anunciantes e serviços</b><small>marcas e o que a marca recebe</small></span></button></li><li><button type="button" onclick="jump(10,'pg20')"><em>20</em><span><b>Como eu trabalho</b><small>formatos de conteúdo</small></span></button></li><li><button type="button" onclick="jump(10,'pg21')"><em>21</em><span><b>Contato</b><small>vamos criar algo juntos?</small></span></button></li></ul></div><div class="spk " style="right:7cqw;top:9cqw;width:7cqw;height:7cqw"></div><div class="folio">02 · Julia Gold</div></section>
 </div>
 <div class="leaf l2" id="leaf2">
 <section class="pg fr" id="pg3"><div class="pad"><span class="k">carta da julia</span><h3 class="big">Muito prazer, <span class="it">Ju</span></h3>
@@ -261,8 +270,8 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 <p class="tx">Passei a deixar meu lado artístico gritar e a criar conteúdo sobre tudo que gosto: moda, humor, fitness, autocuidado, dicas e muito mais. Eu amo mostrar tudo que uso e faço nos meus dias e incentivar as pessoas a serem protagonistas das próprias vidas.</p></div></div><div class="folio">Julia Gold · 03</div></section>
 <section class="pg bk vin" id="pg4"><div class="pad"><span class="k">pesquisa de audiência</span><h3 class="big">Meus <span class="it">números</span></h3>
 <div class="nb">
-<div><b style="color:var(--ouro)">885<small>mil</small></b><span>visualizações</span></div>
-<div><b style="color:var(--ouro)">+137<small>%</small></b><span>de visualizações em relação ao período anterior</span></div>
+<div><b style="color:var(--ouro)">1<small>milhão</small></b><span>de visualizações</span></div>
+<div><b style="color:var(--ouro)">+159,9<small>%</small></b><span>de visualizações em relação ao período anterior</span></div>
 <div><b>10<small>mil</small></b><span>seguidores</span></div>
 <div><b>1,6<small>mil</small></b><span>visitas ao perfil</span></div>
 <div><b>88,5<small>%</small></b><span>do público é feminino</span></div>
@@ -308,60 +317,72 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 </div>
 <div class="leaf l6" id="leaf6">
 <section class="pg fr" id="pg11"><div class="pad"><span class="k">em vídeo</span><h3 class="big">Life<span class="it">style</span></h3></div>
-<a class="vd" style="left:6cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/2353edc1e40d3374aec203370bd1f5a2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Pantene</span></a><a class="vd" style="left:36.7cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/47f16973010f098cc27f30010ee830a0.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Unboxing</span></a><a class="vd" style="left:67.4cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/1efc662253661d343ace7a2a450cea46.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Unboxing</span></a><ul class="vl"><li><b>Pantene</b><span>Rotina de cabelo, com o resultado</span></li><li><b>Unboxing</b><span>Perfume e maquiagem</span></li><li><b>Unboxing</b><span>Perfume e base</span></li></ul><p class="vn">O produto entra no meu dia, não só na prateleira.</p>
+<a class="vd" style="left:6cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/share/IZSFPOL2m" target="_blank" rel="noopener" aria-label="Ver o Reel da Pantene no Instagram"><video src="assets/2353edc1e40d3374aec203370bd1f5a2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Pantene</span></a><a class="vd" style="left:36.7cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/47f16973010f098cc27f30010ee830a0.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Unboxing</span></a><a class="vd" style="left:67.4cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/1efc662253661d343ace7a2a450cea46.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Unboxing</span></a><ul class="vl"><li><b>Pantene</b><span>Rotina de cabelo, com o resultado</span></li><li><b>Unboxing</b><span>Perfume e maquiagem</span></li><li><b>Unboxing</b><span>Perfume e base</span></li></ul><p class="vn">O produto entra no meu dia, não só na prateleira.</p>
 <div class="folio">Julia Gold · 11</div></section>
 <section class="pg bk" id="pg12"><div class="pad"><span class="k">em vídeo</span><h3 class="big">Publici<span class="it">dade</span></h3></div>
 <a class="vd" style="left:6cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/f9cc8e41e4178d7b5e0131625e3a1ca2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Potere</span></a><a class="vd" style="left:36.7cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/b16e1510a840abf426cd23e7db18f3bb.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Nature Food Tech</span></a><a class="vd" style="left:67.4cqw;top:36cqw;width:26.6cqw;height:47.3cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><video src="assets/2246d5cd6fe323cbcd284ff1e28e1ae8.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Squezzy</span></a><ul class="vl"><li><b>Potere</b><span>Acessórios no dia a dia</span></li><li><b>Nature Food Tech</b><span>Unboxing da caixa de barrinhas</span></li><li><b>Squezzy</b><span>Demonstração do produto</span></li></ul><p class="vn">Cada marca com o seu formato.</p>
 <div class="folio">12 · Julia Gold</div></section>
 </div>
 <div class="leaf l7" id="leaf7">
-<section class="pg fr" id="pg13"><div class="pad"><span class="k">skincare</span><h3 class="big">Pe<span class="it">le</span></h3><p class="tx" style="margin-top:3cqw;max-width:60cqw">Produtos e rotinas.</p></div>
+<section class="pg fr" id="pg13"><div class="pad"><span class="k">entregas · publicidade</span><h3 class="big">Re<span class="it">els</span></h3></div>
+<a class="vd" style="left:6cqw;top:36cqw;width:19.2cqw;height:34.1cqw" href="https://www.instagram.com/share/IZSFPOL2m" target="_blank" rel="noopener" aria-label="Ver Reel da Pantene no Instagram"><video src="assets/2353edc1e40d3374aec203370bd1f5a2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Pantene</span></a><a class="vd" style="left:28.3cqw;top:36cqw;width:19.2cqw;height:34.1cqw" href="https://www.instagram.com/share/DouP0it-l" target="_blank" rel="noopener" aria-label="Ver Reel do procedimento estético no Instagram"><video src="assets/cbc096017d536decd771da158ba798e6.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Procedimento</span></a><a class="vd" style="left:50.6cqw;top:36cqw;width:19.2cqw;height:34.1cqw" href="https://www.instagram.com/share/FSjzf_tOR" target="_blank" rel="noopener" aria-label="Ver Reel da SHEIN no Instagram"><video src="assets/6a20cf16af4d72b2848544b7a759c0bb.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">SHEIN</span></a><a class="vd" style="left:72.9cqw;top:36cqw;width:19.2cqw;height:34.1cqw" href="https://www.instagram.com/share/FeT7FdJI7" target="_blank" rel="noopener" aria-label="Ver Reel de review de base no Instagram"><video src="assets/6bbc12c7ef23890b4656447e3273e1ba.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Base</span></a>
+<ul class="vl" style="top:76cqw"><li><b style="flex-basis:30cqw">Pantene</b><span>Novo Pantene Diamond Glow</span></li><li><b style="flex-basis:30cqw">Procedimento estético</b><span>Meu primeiro procedimento estético</span></li><li><b style="flex-basis:30cqw">SHEIN</b><span>Meus pedidos da SHEIN</span></li><li><b style="flex-basis:30cqw">Base</b><span>Review de base</span></li></ul>
+<p class="vn">Cada Reel abre direto no Instagram.</p>
+<div class="folio">Julia Gold · 13</div></section>
+<section class="pg bk" id="pg14"><div class="pad"><span class="k">entregas · publicidade</span><h3 class="big">Sto<span class="it">ries</span></h3></div>
+<div class="vd" style="left:6cqw;top:36cqw;width:19.2cqw;height:34.1cqw" role="img" aria-label="Stories Auralina"><video src="assets/dd07f34eb73bf16049ab296691ee7cb1.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="tg">Auralina</span></div><div class="vd" style="left:28.3cqw;top:36cqw;width:19.2cqw;height:34.1cqw" role="img" aria-label="Stories Pantene"><video src="assets/d4e01310e966b18f7ea039992f185645.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="tg">Pantene</span></div><div class="vd" style="left:50.6cqw;top:36cqw;width:19.2cqw;height:34.1cqw" role="img" aria-label="Stories Squezzy"><video src="assets/2246d5cd6fe323cbcd284ff1e28e1ae8.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="tg">Squezzy</span></div><div class="vd" style="left:72.9cqw;top:36cqw;width:19.2cqw;height:34.1cqw" role="img" aria-label="Stories Potere"><video src="assets/f9cc8e41e4178d7b5e0131625e3a1ca2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="tg">Potere</span></div>
+<ul class="vl" style="top:76cqw"><li><b style="flex-basis:30cqw">Auralina</b><span>Unboxing com skincare</span></li><li><b style="flex-basis:30cqw">Pantene</b><span>Unboxing da linha Diamond Glow</span></li><li><b style="flex-basis:30cqw">Squezzy</b><span>Demonstração do produto</span></li><li><b style="flex-basis:30cqw">Potere</b><span>Acessórios no dia a dia</span></li></ul>
+<p class="vn">Stories que entreguei para as marcas.</p>
+<div class="folio">14 · Julia Gold</div></section>
+</div>
+<div class="leaf l8" id="leaf8">
+<section class="pg fr" id="pg15"><div class="pad"><span class="k">skincare</span><h3 class="big">Pe<span class="it">le</span></h3><p class="tx" style="margin-top:3cqw;max-width:60cqw">Produtos e rotinas.</p></div>
 <div class="im" style="left:7cqw;top:38cqw;width:28cqw;height:50cqw"><img src="assets/55f8c0175f8038567d74953acb13759c.jpg" style="object-position:50% 40%" alt="Limpeza de pele em clínica com eletrodo de vidro"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Clínica</span></div>
 <div class="im" style="left:38cqw;top:38cqw;width:28cqw;height:50cqw"><img src="assets/e8a0520ece4f3fc3b26685fdacccdd65.jpg" style="object-position:50% 30%" alt="Selfie com máscara facial rosa"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Máscara</span></div>
 <div class="im" style="left:69cqw;top:38cqw;width:24cqw;height:50cqw"><img src="assets/7924e52861e8dcd074f67ff63d70e373.jpg" style="object-position:50% 45%" alt="Selfie de roupão azul com um produto na mão"></div>
 <div class="im" style="left:7cqw;top:91cqw;width:40cqw;height:36cqw"><img src="assets/be29b9d37c72dc31322e9a0403d347b1.jpg" style="object-position:50% 50%" alt="Passando sérum no rosto, toalha na cabeça"><span class="cap" style="left:1.6cqw;bottom:1.6cqw">Sérum</span></div>
 <div class="im" style="left:50cqw;top:91cqw;width:21cqw;height:36cqw"><img src="assets/962c84bf1669ff7c51ca94b9d06e6a6a.jpg" style="object-position:50% 55%" alt="Selfie de roupão azul segurando um produto"></div>
 <div class="im" style="left:74cqw;top:91cqw;width:19cqw;height:36cqw"><img src="assets/08b30488ff2d7b119d75466724860c3c.jpg" style="object-position:50% 50%" alt="Produto de skincare na mão"></div>
-<div class="folio">Julia Gold · 13</div></section>
-<section class="pg bk" id="pg14"><div class="pad"><span class="k">beleza</span><h3 class="big">Ma<span class="it">ke</span></h3><p class="tx" style="margin-top:3cqw;max-width:50cqw">Maquiagem e perfumaria.</p></div>
+<div class="folio">Julia Gold · 15</div></section>
+<section class="pg bk" id="pg16"><div class="pad"><span class="k">beleza</span><h3 class="big">Ma<span class="it">ke</span></h3><p class="tx" style="margin-top:3cqw;max-width:50cqw">Maquiagem e perfumaria.</p></div>
 <div class="im" style="left:7cqw;top:38cqw;width:40cqw;height:52cqw"><img src="assets/79f96bcfcc75da0badab828cf10eedf3.jpg" style="object-position:50% 30%" alt="Julia de roupão e toalha segurando uma base"></div>
 <div class="im" style="left:50cqw;top:32cqw;width:43cqw;height:54cqw;border-radius:21cqw 21cqw 0 0"><img src="assets/09a88c8180435d28b9d48ce8bd92809b.jpg" style="object-position:50% 30%" alt="Julia de roupão passando batom"></div>
 <div class="im" style="left:7cqw;top:94cqw;width:30cqw;height:34cqw"><img src="assets/5690143f4fd9d3bb5b9f9253cc7bec91.jpg" style="object-position:50% 30%" alt="Passando blush com pincel"></div>
-<a class="vd" style="left:40cqw;top:92cqw;width:19cqw;height:33.8cqw" href="https://www.instagram.com/juliagold._/reels/" target="_blank" rel="noopener" aria-label="Ver maquiagem em vídeo"><video src="assets/6bbc12c7ef23890b4656447e3273e1ba.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Maquiagem</span></a>
+<a class="vd" style="left:40cqw;top:92cqw;width:19cqw;height:33.8cqw" href="https://www.instagram.com/share/FeT7FdJI7" target="_blank" rel="noopener" aria-label="Ver o review de base no Instagram"><video src="assets/6bbc12c7ef23890b4656447e3273e1ba.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rl"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reels</span><span class="tg">Maquiagem</span></a>
 <div class="im" style="left:62cqw;top:92cqw;width:31cqw;height:34cqw"><img src="assets/6fc8ba250fd0695516c929f9bd06ac73.jpg" style="object-position:50% 30%" alt="Julia segurando um body splash vermelho"></div>
-<div class="folio">14 · Julia Gold</div></section>
+<div class="folio">16 · Julia Gold</div></section>
 </div>
-<div class="leaf l8" id="leaf8">
-<section class="pg fr" id="pg15"><div class="pad"><span class="k">anunciantes</span><h3 class="big">Marcas <span class="it">que confiaram</span></h3></div>
+<div class="leaf l9" id="leaf9">
+<section class="pg fr" id="pg17"><div class="pad"><span class="k">anunciantes</span><h3 class="big">Marcas <span class="it">que confiaram</span></h3></div>
 <div class="bgs"><div class="bg lg"><img src="assets/8f72b3c7632206b8cc584adf958021da.png" alt="Logo Squezzy" loading="lazy"></div><div class="bg lg"><img src="assets/b66da76b6b2231565bb99a7424018867.png" alt="Logo Super Nutrition" loading="lazy"></div><div class="bg lg"><img src="assets/d28da872630c5d3a375182029e5fde56.png" alt="Logo Nature Food Tech" loading="lazy"></div><div class="bg lg"><img src="assets/18980fbcf74c66c6837de5300b8d4067.png" alt="Logo Potere" loading="lazy"></div><div class="bg lg"><img src="assets/966cd3a53096a58d0066e9784baaa95c.png" alt="Logo Rituária" loading="lazy"></div><div class="bg lg"><img src="assets/99047b23e4cc98a347a1e3c6a8707f17.png" alt="Logo Ayurterra" loading="lazy"></div><div class="bg lg"><img src="assets/e0977367453d00d9163f68b709ec3b8b.png" alt="Logo Pantene" loading="lazy"></div><div class="bg lg"><img src="assets/f022107abb3a12ad63f942b818b9f7ee.png" alt="Logo Desinchá" loading="lazy"></div><div class="bg lg"><img src="assets/634f1a493033af827fd0d56482167827.png" alt="Logo Auralina" loading="lazy"></div><div class="bg lg"><img src="assets/36179364d883df0f4f2c7a020ae6e091.png" alt="Logo Bioré" loading="lazy"></div><div class="bg eo" style="background:var(--rosa2)"><i>e outras</i></div></div>
-<div class="folio">Julia Gold · 15</div></section>
-<section class="pg bk rosa" id="pg16"><div class="pad"><span class="k">reportagem especial · projeto meu</span><h3 class="big">Elas em <span class="it">Evolução</span></h3><p class="tx" style="margin-top:3cqw;max-width:64cqw">Mulheres reunidas, movimento ao ar livre e muita troca. Alguns registros do dia.</p></div>
+<div class="folio">Julia Gold · 17</div></section>
+<section class="pg bk rosa" id="pg18"><div class="pad"><span class="k">reportagem especial · projeto meu</span><h3 class="big">Elas em <span class="it">Evolução</span></h3><p class="tx" style="margin-top:3cqw;max-width:64cqw">Mulheres reunidas, movimento ao ar livre e muita troca. Alguns registros do dia.</p></div>
 <div class="im" style="left:7cqw;top:48cqw;width:40cqw;height:62cqw;border-radius:20cqw 20cqw 0 0"><img src="assets/d0318758a8503cb314da7fc0b46ff6bb.jpg" style="object-position:50% 40%" alt="Conjunto branco diante de um lago"></div>
 <div class="im" style="left:50cqw;top:48cqw;width:43cqw;height:30cqw"><img src="assets/86b0da6bf1a9fa96fedac2141992ec7a.jpg" alt="Correndo em uma alameda do parque"></div>
 <div class="im" style="left:50cqw;top:81cqw;width:43cqw;height:29cqw"><img src="assets/d760328fb1cda92166fda2e887314d58.jpg" alt="Mulheres treinando em grupo em um parque"></div>
-<div class="spk w" style="left:46cqw;top:113cqw;width:8cqw;height:8cqw"></div><div class="folio">16 · Julia Gold</div></section>
+<div class="spk w" style="left:46cqw;top:113cqw;width:8cqw;height:8cqw"></div><div class="folio">18 · Julia Gold</div></section>
 </div>
-<div class="leaf l9" id="leaf9">
-<section class="pg fr" id="pg17"><div class="pad"><span class="k">serviços</span><h3 class="big">O que a marca <span class="it">recebe</span></h3><ul class="ig">
+<div class="leaf l10" id="leaf10">
+<section class="pg fr" id="pg19"><div class="pad"><span class="k">serviços</span><h3 class="big">O que a marca <span class="it">recebe</span></h3><ul class="ig">
 <li><span class="spk"></span>Desenvolvimento de roteiro</li><li><span class="spk"></span>Conteúdo humanizado e autêntico</li><li><span class="spk"></span>Stories e reels do produto fazendo parte da minha rotina</li>
-<li><span class="spk"></span>Aumento do reconhecimento da marca</li><li><span class="spk"></span>Campanhas que conectam com o público-alvo</li><li><span class="spk"></span>Construção de relacionamento e fidelização</li></ul></div><div class="folio">Julia Gold · 17</div></section>
-<section class="pg bk rosa" id="pg18"><div class="pad"><span class="k">como eu trabalho</span><h3 class="big">Meu jeito <span class="it">de trabalhar</span></h3>
+<li><span class="spk"></span>Aumento do reconhecimento da marca</li><li><span class="spk"></span>Campanhas que conectam com o público-alvo</li><li><span class="spk"></span>Construção de relacionamento e fidelização</li></ul></div><div class="folio">Julia Gold · 19</div></section>
+<section class="pg bk rosa" id="pg20"><div class="pad"><span class="k">como eu trabalho</span><h3 class="big">Meu jeito <span class="it">de trabalhar</span></h3>
 <p class="tx" style="margin-top:6cqw">Cada marca trabalha com um formato. Eu junto o útil ao agradável para trabalhar da melhor forma com cada uma, sem perder a minha espontaneidade e a identidade da marca.</p>
 <ul class="chips wk"><li>unboxing</li><li>problema x solução</li><li>demonstração</li><li>mini vlog</li><li>rotina</li><li>stories com conexão</li></ul>
 <p class="tx" style="margin-top:6cqw">Em conteúdos UGC e de parceria.</p></div>
 <div class="im" style="left:7cqw;top:98cqw;width:27.3cqw;height:28cqw;border-radius:13cqw 13cqw 0 0"><img src="assets/7da6c13f9bfd8ed15df60a41a74dc70f.jpg" style="object-position:50% 40%" alt="Julia de boné verde segurando latas de creatina"></div>
 <div class="im" style="left:36.3cqw;top:98cqw;width:27.3cqw;height:28cqw"><img src="assets/2e326a1da60e30167cb99d66b0d72f18.jpg" style="object-position:50% 86%" alt="Máscara e leave-in Pantene ao lado da piscina"></div>
 <div class="im" style="left:65.6cqw;top:98cqw;width:27.3cqw;height:28cqw;border-radius:13cqw 13cqw 0 0"><img src="assets/94030849788e2e8992f1aa85d87527d9.jpg" style="object-position:50% 40%" alt="Barra de proteína na mão"></div>
-<div class="spk w" style="left:80cqw;top:84cqw;width:8cqw;height:8cqw"></div><div class="folio">18 · Julia Gold</div></section>
+<div class="spk w" style="left:80cqw;top:84cqw;width:8cqw;height:8cqw"></div><div class="folio">20 · Julia Gold</div></section>
 </div>
-<div class="leaf l10" id="leaf10">
-<section class="pg fr cta" id="pg19"><div class="pad"><span class="k">contato</span><h3 class="big"><span class="it">Vamos criar</span> algo juntas?</h3>
-<p class="tx" style="margin-top:4cqw;max-width:44cqw">Me conta o que a sua marca quer contar e eu volto com a ideia de formato, roteiro e prazo.</p>
-<div class="ctl2"><a class="btn r" href="mailto:juliagold.contato@gmail.com">Enviar e-mail</a><a class="btn l" href="https://wa.me/5511934443138" target="_blank" rel="noopener">WhatsApp</a><a class="btn l" href="https://www.instagram.com/juliagold._/" target="_blank" rel="noopener">Instagram</a></div>
-<p class="ct-i" style="max-width:44cqw"><b>E-mail</b> juliagold.contato@gmail.com<br><b>WhatsApp</b> (11) 93444-3138<br><b>Instagram</b> @juliagold._</p></div>
-<div class="im" style="right:7cqw;top:48cqw;width:39cqw;height:76cqw;border-radius:19.5cqw 19.5cqw 0 0"><img src="assets/a8a731471e78ca2102958fd54fca58cc.jpg" style="object-position:50% 20%" alt="Julia de top marrom diante de uma parede de quadros"></div>
-<div class="spk " style="left:50cqw;top:112cqw;width:8cqw;height:8cqw"></div><div class="folio">Julia Gold · 19</div></section>
-<section class="pg bk back" id="pg20"><div class="im" style="inset:0"><img src="assets/ec44f379809562d4077ab6eaf3a2c125.jpg" style="object-position:50% 20%" alt="Selfie de roupão no banheiro"></div><div class="cv-shade" style="background:linear-gradient(180deg,rgba(40,10,18,0) 40%,rgba(40,10,18,.85))"></div>
+<div class="leaf l11" id="leaf11">
+<section class="pg fr cta" id="pg21"><div class="pad"><span class="k">contato</span><h3 class="big"><span class="it">Vamos criar</span> algo juntos?</h3></div>
+<div class="im" style="left:7cqw;top:37cqw;bottom:61cqw;width:41cqw;border-radius:20.5cqw 20.5cqw 3cqw 3cqw"><img src="assets/a8a731471e78ca2102958fd54fca58cc.jpg" style="object-position:50% 20%" alt="Julia de top marrom diante de uma parede de quadros"></div>
+<div class="ctq" style="left:53cqw;right:7cqw;top:37cqw;bottom:61cqw"><p>Me conta o que a sua marca quer contar e eu volto com a ideia de formato, roteiro e prazo.</p></div>
+<div class="ctcs"><a class="ctc ou" href="mailto:juliagold.contato@gmail.com?subject=Parceria%20com%20a%20Julia%20Gold" target="_blank" rel="noopener"><span><b>Enviar e-mail</b><small>juliagold.contato@gmail.com</small></span><i aria-hidden="true">→</i></a><a class="ctc" href="https://wa.me/5511934443138" target="_blank" rel="noopener"><span><b>WhatsApp</b><small>(11) 93444-3138</small></span><i aria-hidden="true">→</i></a><a class="ctc" href="https://www.instagram.com/juliagold._/" target="_blank" rel="noopener"><span><b>Instagram</b><small>@juliagold._</small></span><i aria-hidden="true">→</i></a></div>
+<a class="ctg" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=juliagold.contato@gmail.com&amp;su=Parceria%20com%20a%20Julia%20Gold" target="_blank" rel="noopener">Prefere o Gmail? Escrever por aqui</a>
+<div class="spk " style="left:85cqw;top:33cqw;width:7cqw;height:7cqw"></div><div class="folio">Julia Gold · 21</div></section>
+<section class="pg bk back" id="pg22"><div class="im" style="inset:0"><img src="assets/ec44f379809562d4077ab6eaf3a2c125.jpg" style="object-position:50% 20%" alt="Selfie de roupão no banheiro"></div><div class="cv-shade" style="background:linear-gradient(180deg,rgba(40,10,18,0) 40%,rgba(40,10,18,.85))"></div>
 <div class="bk-w"><b>JULIA</b><i>Gold</i><span>obrigada por folhear</span></div></section>
 </div>
 <div class="fold-u" aria-hidden="true"><div class="fold-s"></div></div>
@@ -386,8 +407,8 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 
   function turn(d) {
     finish();
-    if (isMob()) { flipTo(clamp(state.m + d, 1, 20)); }
-    else { state.s = clamp(state.s + d, 0, 10); render(); }
+    if (isMob()) { flipTo(clamp(state.m + d, 1, 22)); }
+    else { state.s = clamp(state.s + d, 0, 11); render(); }
   }
   function jump(s, id) {
     finish();
@@ -404,7 +425,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     var book = $('book'), box = book.getBoundingClientRect();
     curl = { top: Math.min(state.m, to), from: state.m, to: to, w: box.width, h: box.height, lift: 0, low: low, raf: 0 };
     curl.x = to > state.m ? curl.w : -curl.w;
-    for (var p = 1; p <= 20; p++) {
+    for (var p = 1; p <= 22; p++) {
       var on = p === state.m || p === to;
       $('pg' + p).classList.toggle('hid', !on);
       if (on) $('pg' + p).classList.remove('gone');
@@ -524,7 +545,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
       if (Math.abs(dx) < 6 || Math.abs(dx) < Math.abs(dy)) return;
       var dir = dx < 0 ? 1 : -1, r = $('book').getBoundingClientRect();
       g.mob = isMob();
-      if (g.mob ? (state.m + dir < 1 || state.m + dir > 20) : (state.s + dir < 0 || state.s + dir > 10)) { drag = null; return; }
+      if (g.mob ? (state.m + dir < 1 || state.m + dir > 22) : (state.s + dir < 0 || state.s + dir > 11)) { drag = null; return; }
       g.dir = dir;
       g.x0 = e.clientX; dx = 0;
       if (g.mob) {
@@ -572,11 +593,11 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
   function label() {
     var s = state.s, m = state.m;
     $('lbl').textContent = isMob()
-      ? (m === 1 ? 'Capa' : m === 20 ? 'Contracapa' : 'Página ' + m + ' de 20')
-      : (s === 0 ? 'Capa' : s === 10 ? 'Contracapa' : 'Páginas ' + (2 * s) + '–' + (2 * s + 1) + ' de 20');
+      ? (m === 1 ? 'Capa' : m === 22 ? 'Contracapa' : 'Página ' + m + ' de 22')
+      : (s === 0 ? 'Capa' : s === 11 ? 'Contracapa' : 'Páginas ' + (2 * s) + '–' + (2 * s + 1) + ' de 22');
     // No arrow where there is no page left to turn
     $('arL').disabled = isMob() ? m === 1 : s === 0;
-    $('arR').disabled = isMob() ? m === 20 : s === 10;
+    $('arR').disabled = isMob() ? m === 22 : s === 11;
   }
 
   function corner(p, dir) {
@@ -595,13 +616,13 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 
     var book = document.getElementById('book');
     book.classList.remove('cl', 'en');
-    if (s === 0) book.classList.add('cl'); else if (s === 10) book.classList.add('en');
+    if (s === 0) book.classList.add('cl'); else if (s === 11) book.classList.add('en');
 
-    for (var k = 1; k <= 10; k++) {
+    for (var k = 1; k <= 11; k++) {
       var leaf = document.getElementById('leaf' + k);
       if (leaf) leaf.classList.toggle('on', s >= k);
     }
-    for (var p = 1; p <= 20; p++) {
+    for (var p = 1; p <= 22; p++) {
       var pg = document.getElementById('pg' + p);
       if (!pg) continue;
       // Neighbours stay laid out but invisible, ready for the next turn
@@ -619,7 +640,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
   document.addEventListener('DOMContentLoaded', function () {
     var book = document.getElementById('book');
     // The pink corners belong to the pages, so they turn and fold together with the paper
-    for (var p = 1; p <= 20; p++) { if (p < 20) corner(p, 1); if (p > 1) corner(p, -1); }
+    for (var p = 1; p <= 22; p++) { if (p < 22) corner(p, 1); if (p > 1) corner(p, -1); }
     book.addEventListener('pointerdown', down);
     book.addEventListener('pointermove', move);
     book.addEventListener('pointerup', function (e) { up(e, false); });
