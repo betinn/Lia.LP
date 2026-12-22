@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Browser checks for the media kit page",
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}
