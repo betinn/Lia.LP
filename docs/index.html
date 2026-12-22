@@ -75,7 +75,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
 .fold-s{position:absolute;left:0;top:-100%;width:60%;height:300%;transform-origin:0 50%}
 .fold-u .fold-s{background:linear-gradient(90deg,rgba(40,12,16,.45),rgba(40,12,16,.12) 35%,rgba(40,12,16,0))}
 .turn-u{position:absolute;top:0;height:100%;overflow:hidden;pointer-events:none}
-.turn-s{position:absolute;left:0;top:-100%;width:60%;height:300%;transform-origin:0 50%;pointer-events:none;z-index:25}
+.turn-s{position:absolute;left:0;top:-100%;width:60%;height:300%;transform-origin:0 50%;pointer-events:none;z-index:25;will-change:transform,opacity}
 .turn-u .turn-s{background:linear-gradient(90deg,rgba(40,12,16,.45),rgba(40,12,16,.12) 35%,rgba(40,12,16,0))}
 .pg .turn-s{background:linear-gradient(90deg,rgba(60,25,15,.34),rgba(255,255,255,.5) 14%,rgba(60,25,15,.1) 42%,rgba(60,25,15,0))}
 .fold .fold-s{background:linear-gradient(90deg,rgba(60,25,15,.34),rgba(255,255,255,.55) 14%,rgba(60,25,15,.1) 42%,rgba(60,25,15,0))}
@@ -540,6 +540,9 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     sp.top.style.transform = 'translateX(' + sp.tb + 'px)';
     sp.back.style.transformOrigin = '0 0';
     sp.back.style.zIndex = 2; // the bent part always lies over the page on top
+    // Each page gets its own layer for the length of the turn, so moving the crease only re-cuts it:
+    // without this, a big tablet repaints both pages every frame and shows what is behind until it catches up
+    sp.top.style.willChange = sp.back.style.willChange = 'transform, clip-path';
     // Shade on the page being uncovered, and light and shade on the bent paper
     sp.under = document.createElement('div');
     sp.under.className = 'turn-u';
@@ -593,7 +596,7 @@ min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;
     if (!sp) return;
     cancelAnimationFrame(sp.raf);
     spread = null;
-    [sp.top, sp.back].forEach(function (e) { e.style.transform = ''; e.style.transformOrigin = ''; e.style.zIndex = ''; setClip(e, ''); });
+    [sp.top, sp.back].forEach(function (e) { e.style.transform = ''; e.style.transformOrigin = ''; e.style.zIndex = ''; e.style.willChange = ''; setClip(e, ''); });
     sp.under.remove(); sp.fs.remove();
     // Land the leaf where its class puts it, without replaying the old 3D turn
     var leaf = sp.leaf;
