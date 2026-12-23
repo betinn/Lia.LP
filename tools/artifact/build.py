@@ -10,7 +10,7 @@ site=open('docs/index.html',encoding='utf-8').read().replace('\r\n','\n')
 def one(p,s): m=re.search(p,s,re.S); assert m,p; return m
 css=one(r'<style>(.*?)</style>',site).group(1)
 leaves=site[site.index('<div class="leaf l1"'):site.index('<div class="fold-u"')]
-art_leaves=art[art.index('<div class="leaf l1'):art.index('<button type="button" class="dog dr')]
+art_leaves=art[art.index('<div class="leaf l1'):art.index('<div class="fold-u"')]
 go={(m.group(2),m.group(3)):m.group(1) for m in re.finditer(r"go(\d+): \(\) => this\.jump\((\d+), '(pg\d+)'\)",art)}
 leaves=re.sub(r"onclick=\"jump\((\d+),'(pg\d+)'\)\"",lambda m:'onClick="{{go%s}}"'%go[(m.group(1),m.group(2))],leaves)
 leaves=re.sub(r'<div class="leaf l(\d+)" id="leaf\1">',r'<div class="leaf l\1 {{f\1}}" id="leaf\1">',leaves)

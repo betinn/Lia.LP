@@ -42,4 +42,8 @@ Existe um artifact de design no claude.ai com a mesma revista, que precisa ficar
 3. Rode `python tools/artifact/build.py <Revista.dc.html baixado> <saída> tools/artifact/logic.js` a partir da raiz.
 4. Confira a diferença e envie a saída como `project/Revista.dc.html`.
 
-O build para se os textos ou as imagens das páginas forem diferentes entre site e artifact. Nesse caso, traga primeiro as mudanças de conteúdo do artifact para o site.
+O build para se os textos ou as imagens das páginas forem diferentes entre site e artifact. Nesse caso, traga primeiro as mudanças de conteúdo do artifact para o site:
+
+1. Baixe para `docs/assets/` as fotos e vídeos novos do artifact, com o nome `<id>.<ext>` (o id é o do `/_blob/<id>`).
+2. Rode `python tools/artifact/to_site.py <Revista.dc.html baixado>` a partir da raiz. Ele troca o `<style>` e as páginas do site; o script do site não muda.
+3. Confira: rodar o `build.py` com o mesmo arquivo baixado deve gerar um arquivo idêntico a ele.
